@@ -1,0 +1,45 @@
+.rating-stars {
+  font-size: 2rem;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: #ddd;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.star-btn:hover:not(:disabled) {
+  transform: scale(1.1);
+  color: #ffc107;
+}
+
+.star-btn.active {
+  color: #ffc107;
+}
+
+.star-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.rating-text {
+  font-size: 1.1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.order-info {
+  border-left: 3px solid #0d6efd;
+}
+
+
+
+
+
+
+
+

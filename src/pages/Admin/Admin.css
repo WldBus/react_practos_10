@@ -1,0 +1,52 @@
+.admin-header {
+  padding: 20px 0;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.admin-tabs .nav-link {
+  color: #6c757d;
+  font-weight: 500;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 12px 20px;
+}
+
+.admin-tabs .nav-link:hover {
+  color: #FF6B35;
+  border-bottom-color: #FF6B35;
+}
+
+.admin-tabs .nav-link.active {
+  color: #FF6B35;
+  background-color: transparent;
+  border-bottom-color: #FF6B35;
+  font-weight: 600;
+}
+
+.admin-tabs .nav-tabs {
+  border-bottom: 2px solid #e9ecef;
+}
+
+.table-responsive {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.table thead {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 10;
+}
+
+.table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+
+
+
+
+
+

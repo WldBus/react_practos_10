@@ -1,0 +1,84 @@
+.notification-toggle {
+  color: #495057;
+  text-decoration: none;
+  padding: 0.5rem;
+  border: none;
+  background: none;
+}
+
+.notification-toggle:hover,
+.notification-toggle:focus {
+  color: #007bff;
+  background: none;
+  border: none;
+}
+
+.notification-toggle::after {
+  display: none;
+}
+
+.notification-badge {
+  font-size: 0.65rem;
+  padding: 0.2em 0.4em;
+  min-width: 1.2em;
+  text-align: center;
+}
+
+.notification-dropdown-menu {
+  width: 350px;
+  max-width: 90vw;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.notification-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.notification-item {
+  padding: 0.75rem;
+  border-left: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.notification-item:hover {
+  background-color: #f8f9fa;
+  border-left-color: #007bff;
+}
+
+.notification-icon {
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin-top: 0.1rem;
+}
+
+.notification-subject {
+  font-size: 0.9rem;
+  color: #212529;
+}
+
+.notification-message {
+  font-size: 0.85rem;
+  color: #6c757d;
+  line-height: 1.4;
+}
+
+/* Скроллбар для списка уведомлений */
+.notification-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notification-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.notification-list::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.notification-list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+

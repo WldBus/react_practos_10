@@ -1,0 +1,14 @@
+.auth-card {
+  border: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 15px;
+}
+
+.auth-card .form-label {
+  font-weight: 500;
+  color: var(--dark-gray);
+}
+
+
+
+

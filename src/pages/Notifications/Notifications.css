@@ -1,0 +1,52 @@
+.notifications-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.notification-card {
+  transition: all 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.notification-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.notification-card.unread {
+  background-color: #f8f9fa;
+  border-left-color: #007bff;
+}
+
+.notification-icon-large {
+  font-size: 1.5rem;
+  color: #6c757d;
+  margin-top: 0.25rem;
+}
+
+.notification-message {
+  color: #495057;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .notifications-list {
+    max-width: 100%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
